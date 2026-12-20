@@ -460,15 +460,26 @@ process_app() {
         rm -f "${USER_BIN_DIR}/antigravity"
     fi
 
+    local app_icon="applications-development"
+    if [ -f "${PIXMAPS_DIR}/antigravity.png" ]; then
+        app_icon="${PIXMAPS_DIR}/antigravity.png"
+    elif [ -f "${PIXMAPS_DIR}/antigravity-ide.png" ]; then
+        app_icon="${PIXMAPS_DIR}/antigravity-ide.png"
+    fi
+
     mkdir -p "$DESKTOP_DIR"
     cat << DEOF > "${DESKTOP_DIR}/antigravity.desktop"
 [Desktop Entry]
-Name=Antigravity
+Name=Antigravity App
 Comment=Google Antigravity App
+GenericName=AI Development Hub
 Exec=${APP_SYS_BIN} %U
+Icon=${app_icon}
 Type=Application
 StartupNotify=true
+StartupWMClass=antigravity-app
 Categories=Development;IDE;
+Keywords=antigravity;app;ai;
 DEOF
 
     if command -v update-desktop-database >/dev/null 2>&1; then

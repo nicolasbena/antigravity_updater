@@ -7,6 +7,28 @@ Unified installer and updater for **Google Antigravity** on Linux (**Antigravity
 > [!NOTE]
 > Unofficial community installer script. The MIT license in this repository applies only to this script; Google Antigravity binaries remain subject to Google's terms.
 
+## ⚡ Quick Install (1 command, nothing to clone!)
+
+> [!TIP]
+> **Ready in seconds!** Copy and paste this single command in your terminal to install or update **Antigravity IDE + App + CLI** automatically:
+>
+> ```bash
+> curl -fsSL https://raw.githubusercontent.com/nicolasbena/antigravity_updater/main/install.sh | bash
+> ```
+
+With options (use `bash -s --` to pass arguments):
+
+```bash
+# Check available versions without modifying anything
+curl -fsSL https://raw.githubusercontent.com/nicolasbena/antigravity_updater/main/install.sh | bash -s -- --check
+
+# Install/update only one or more components (--ide, --app, --cli)
+curl -fsSL https://raw.githubusercontent.com/nicolasbena/antigravity_updater/main/install.sh | bash -s -- --ide
+
+# Close running instances automatically before updating everything
+curl -fsSL https://raw.githubusercontent.com/nicolasbena/antigravity_updater/main/install.sh | bash -s -- --kill
+```
+
 ## Features
 
 * **All-in-one or selective**: installs/updates all 3 components by default, or only the ones you specify (`--ide`, `--app`, `--cli`).

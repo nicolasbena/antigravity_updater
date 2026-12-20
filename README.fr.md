@@ -4,6 +4,28 @@
 
 Script unifié pour installer et mettre à jour **Google Antigravity** sous Linux (**Antigravity IDE**, **Antigravity App** et **Antigravity CLI** `agy`), compatible avec la majorité des distributions Linux populaires (Ubuntu, Debian, Linux Mint, Pop!_OS, Fedora, RHEL/Rocky, Arch Linux/Manjaro, openSUSE, Alpine).
 
+## ⚡ Installation rapide (1 seule commande, rien à cloner !)
+
+> [!TIP]
+> **Prêt en quelques secondes !** Copiez-collez cette unique commande dans votre terminal pour installer ou mettre à jour **Antigravity IDE + App + CLI** automatiquement :
+>
+> ```bash
+> curl -fsSL https://raw.githubusercontent.com/nicolasbena/antigravity_updater/main/install.sh | bash
+> ```
+
+Avec options (utilisez `bash -s --` pour passer des arguments) :
+
+```bash
+# Vérifier les versions disponibles sans rien modifier
+curl -fsSL https://raw.githubusercontent.com/nicolasbena/antigravity_updater/main/install.sh | bash -s -- --check
+
+# Installer/mettre à jour un ou plusieurs composants (--ide, --app, --cli)
+curl -fsSL https://raw.githubusercontent.com/nicolasbena/antigravity_updater/main/install.sh | bash -s -- --ide
+
+# Fermer automatiquement les instances en cours avant de tout mettre à jour
+curl -fsSL https://raw.githubusercontent.com/nicolasbena/antigravity_updater/main/install.sh | bash -s -- --kill
+```
+
 ## Fonctionnalités
 
 * **Tout-en-un ou à la carte** : installe/met à jour les 3 composants par défaut, ou uniquement ceux demandés (`--ide`, `--app`, `--cli`).
